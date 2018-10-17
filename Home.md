@@ -21,4 +21,4 @@ Rank the objectives in order of decreasing value of importance and the list is
 
 Based on the information gathered through interaction with client, initial survey and completing phase 1.1 the problem definition is formulated as follows 
 ![](https://user-images.githubusercontent.com/42733124/47096259-6ba31f00-d24c-11e8-93a4-e42d43e399a8.png)
-
+![](https://user-images.githubusercontent.com/42733124/47096435-d05e7980-d24c-11e8-9858-dfc5bc8f3682.png)
