@@ -9,4 +9,16 @@ Step 1: Prepare a list of design objectives
 ![](https://user-images.githubusercontent.com/42733124/47095950-d99b1680-d24b-11e8-9444-12c96038a2f6.png)
 1.2 Prioritize the identified design objectives
 Priority among various objectives is set through a technique called Pair-wise Comparison Chart (PCC)
+![](https://user-images.githubusercontent.com/42733124/47096116-27178380-d24c-11e8-92cd-9b20c414e4d8.png)
+Rank the objectives in order of decreasing value of importance and the list is  
+1.The machine must be safe to handle.
+ 
+2.The machine must be affordable.
+  
+3.The machine must be efficient .
+
+4.The robotic arm should have firm and stable base .
+
+Based on the information gathered through interaction with client, initial survey and completing phase 1.1 the problem definition is formulated as follows 
+
 
