@@ -26,3 +26,4 @@ Based on the information gathered through interaction with client, initial surve
 1.The machine must sense the user.
 2.The machine must rotate 360degree.
 3.The machine must feed the user.
+![](https://user-images.githubusercontent.com/42733124/47096647-4367f000-d24d-11e8-9e8b-72c21db0e158.png)
